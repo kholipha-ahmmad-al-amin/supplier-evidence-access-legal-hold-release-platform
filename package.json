@@ -1,0 +1,15 @@
+{
+  "name": "supplier-evidence-access-legal-hold-release-platform",
+  "version": "1.0.0",
+  "description": "Governed supplier evidence legal-hold release service.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": { "express": "^5.1.0" },
+  "devDependencies": { "vitest": "^3.2.4" }
+}
+
